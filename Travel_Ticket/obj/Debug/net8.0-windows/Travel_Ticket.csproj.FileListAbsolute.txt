@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\bin\Debug\net8.0-windows\Travel_Ticket.exe
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\bin\Debug\net8.0-windows\Travel_Ticket.deps.json
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\bin\Debug\net8.0-windows\Travel_Ticket.runtimeconfig.json
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\bin\Debug\net8.0-windows\Travel_Ticket.dll
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\bin\Debug\net8.0-windows\Travel_Ticket.pdb
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.AssemblyInfo.cs
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.dll
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\refint\Travel_Ticket.dll
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.pdb
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\Travel_Ticket.genruntimeconfig.cache
+C:\Users\user\Desktop\Travel_Ticket\Travel_Ticket\obj\Debug\net8.0-windows\ref\Travel_Ticket.dll
